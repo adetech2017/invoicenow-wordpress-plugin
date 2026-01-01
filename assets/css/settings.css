@@ -1,0 +1,113 @@
+/* Invoice Now Settings Page Styles */
+
+.invoicenow-settings-wrap {
+	max-width: 800px;
+	margin: 20px auto;
+	background: #fff;
+	padding: 20px;
+	border-radius: 8px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.invoicenow-settings-wrap h1 {
+	margin-top: 0;
+	color: #333;
+	border-bottom: 2px solid #0073aa;
+	padding-bottom: 10px;
+}
+
+.invoicenow-settings-wrap .form-table {
+	margin-top: 20px;
+}
+
+.invoicenow-settings-wrap .form-table th {
+	padding: 15px 10px;
+	text-align: left;
+	font-weight: 600;
+	color: #333;
+}
+
+.invoicenow-settings-wrap .form-table td {
+	padding: 15px 10px;
+}
+
+.invoicenow-settings-wrap .form-table input[type="text"],
+.invoicenow-settings-wrap .form-table input[type="url"],
+.invoicenow-settings-wrap .form-table input[type="password"] {
+	width: 100%;
+	max-width: 400px;
+	padding: 8px 12px;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	font-size: 14px;
+}
+
+.invoicenow-settings-wrap .form-table input[type="text"]:focus,
+.invoicenow-settings-wrap .form-table input[type="url"]:focus,
+.invoicenow-settings-wrap .form-table input[type="password"]:focus {
+	outline: none;
+	border-color: #0073aa;
+	box-shadow: 0 0 0 2px rgba(0, 115, 170, 0.2);
+}
+
+.invoicenow-settings-wrap .form-table .description {
+	margin-top: 5px;
+	color: #666;
+	font-size: 13px;
+}
+
+.invoicenow-settings-wrap .button.button-primary {
+	background-color: #0073aa;
+	border-color: #006799;
+	color: white;
+	padding: 8px 16px;
+	font-size: 14px;
+	cursor: pointer;
+	border-radius: 4px;
+}
+
+.invoicenow-settings-wrap .button.button-primary:hover {
+	background-color: #006799;
+	border-color: #00569a;
+}
+
+.invoicenow-settings-actions {
+	margin-top: 20px;
+	padding-top: 20px;
+	border-top: 1px solid #eee;
+}
+
+.invoicenow-settings-actions .button {
+	background-color: #f7f7f7;
+	border: 1px solid #ddd;
+	color: #444;
+	padding: 8px 16px;
+	font-size: 14px;
+	cursor: pointer;
+	border-radius: 4px;
+}
+
+.invoicenow-settings-actions .button:hover {
+	background-color: #f0f0f0;
+	border-color: #999;
+}
+
+.invoicenow-settings-wrap .notice {
+	margin: 20px 0;
+	padding: 12px 15px;
+	border-left: 4px solid #dc3545;
+	background-color: #f8f9fa;
+}
+
+.invoicenow-settings-wrap .notice-success {
+	border-left-color: #28a745;
+}
+
+.invoicenow-settings-wrap .notice-error {
+	border-left-color: #dc3545;
+}
+
+.invoicenow-settings-wrap .notice p {
+	margin: 5px 0;
+	color: #333;
+}
